@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JO Profile</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: white;
+      overflow-x: hidden;
+    }
+
+    /* VIDEO BACKGROUND FIXED (NO CUT OFF) */
+    .bg-video {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      min-width: 100%;
+      min-height: 100%;
+      width: auto;
+      height: auto;
+      transform: translate(-50%, -50%);
+      object-fit: cover;
+      z-index: -1;
+    }
+
+    .overlay {
+      background: rgba(0,0,0,0.65);
+      min-height: 100vh;
+      padding: 30px;
+      text-align: center;
+    }
+
+    .profile img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      border: 3px solid white;
+    }
+
+    h1 { margin: 10px 0; }
+
+    .box {
+      margin: 20px auto;
+      max-width: 430px;
+      background: rgba(255,255,255,0.1);
+      padding: 15px;
+      border-radius: 12px;
+      backdrop-filter: blur(6px);
+    }
+
+    a {
+      color: #00e5ff;
+      text-decoration: none;
+      display: block;
+      margin: 6px 0;
+      word-break: break-word;
+    }
+
+    audio {
+      width: 100%;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- VIDEO BACKGROUND -->
+  <video autoplay muted loop class="bg-video">
+    <source src="bg.mp4" type="video/mp4">
+  </video>
+
+  <div class="overlay">
+
+    <!-- PROFILE -->
+    <div class="profile">
+      <img src="profile.jpg">
+      <h1>JO SEMTURE</h1>
+      <p>SELAIN INI CLONE</p>
+    </div>
+
+    <!-- LINK -->
+    <div class="box">
+      <h3>🔗 Link</h3>
+
+      <a href="https://chat.whatsapp.com/CaRBYtHHmDc6zdeml9OHrT?mode=gi_t" target="_blank">
+        Grup WhatsApp
+      </a>
+
+      <a href="https://whatsapp.com/channel/0029VbBTQlICXC3McgM4hp0z" target="_blank">
+        Channel WhatsApp
+      </a>
+
+      <a href="https://wa.me/62881024894127" target="_blank">
+        Chat WhatsApp
+      </a>
+    </div>
+
+    <!-- NOMOR WA -->
+    <div class="box">
+      <h3>📱 Nomor WhatsApp</h3>
+
+      <a href="https://wa.me/6285697069432" target="_blank">
+        +62 856-9706-9432
+      </a>
+
+      <a href="https://wa.me/6285697091739" target="_blank">
+        +62 856-9709-1739
+      </a>
+
+      <a href="https://wa.me/62881024894127" target="_blank">
+        +62 881-0248-94127
+      </a>
+    </div>
+
+    <!-- MUSIK -->
+    <div class="box">
+      <h3>🎵 Musik</h3>
+
+      <audio id="bgm" controls loop>
+        <source src="lagu.mp3" type="audio/mpeg">
+      </audio>
+
+      <p style="font-size:12px; opacity:0.7;">
+        Klik play kalau belum jalan otomatis
+      </p>
+    </div>
+
+  </div>
+
+  <!-- AUTOPLAY MUSIC -->
+  <script>
+    const music = document.getElementById("bgm");
+
+    window.addEventListener("load", () => {
+      music.play().catch(() => {
+        console.log("Autoplay diblokir browser");
+      });
+    });
+  </script>
+
+</body>
+</html>
